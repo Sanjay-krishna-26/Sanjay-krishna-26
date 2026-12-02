@@ -252,9 +252,11 @@ Let's **learn, build, automate, and innovate together.**
 ---
 
 
+
 # 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sanjay-krishna-26&show_icons=true&theme=radical)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Sanjay-krishna-26&show_icons=true&theme=radical)
+
 
 ---
 
