@@ -99,7 +99,7 @@ Key Focus: Pega System Architecture · Enterprise Applications · API Integratio
 
 <h1>4. AgentOps Labs – Support Desk</h1>
 
-<h3>Technologies</h3>: Next.js 14 · TypeScript · Tailwind CSS · PostgreSQL · Neon · JWT · Zod
+<h3>Technologies: Next.js 14 · TypeScript · Tailwind CSS · PostgreSQL · Neon · JWT · Zod </h3>
 
 A full-stack, enterprise-grade support ticket management application designed to streamline support operations through role-based portals, secure authentication, automated notifications, and concurrency-safe ticket assignment.
 
@@ -121,7 +121,7 @@ A full-stack, enterprise-grade support ticket management application designed to
 
 🕒 UTC database timestamps with IST-based display across portals.
 
-<h3>Key Focus</h3>: Full-Stack Development · Database Architecture · Authentication & Authorization · API Development · Concurrency Control · Workflow Automation
+<h3>Key Focus: Full-Stack Development · Database Architecture · Authentication & Authorization · API Development · Concurrency Control · Workflow Automation</h3>
 
 <h2>💡 Areas of Technical Interest</h2>
 
